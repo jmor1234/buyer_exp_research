@@ -20,7 +20,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Agentic Research Core",
+  title: "Buyer Experience Research",
   description: "Cognitive architecture for transforming infinite information into relevant understanding",
 };
 
