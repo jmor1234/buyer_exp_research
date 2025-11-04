@@ -95,8 +95,13 @@ export function AppSidebar() {
   return (
     <Sidebar side="left" variant="sidebar" collapsible="icon" className="border-0">
       <SidebarHeader>
-        <div className="flex items-center gap-2">
-          <ModeToggle />
+        <div className="flex flex-col gap-2">
+          <div className="text-xs font-medium text-muted-foreground uppercase tracking-wide px-2">
+            Buyer Research
+          </div>
+          <div className="flex items-center gap-2">
+            <ModeToggle />
+          </div>
         </div>
       </SidebarHeader>
       <SidebarContent>

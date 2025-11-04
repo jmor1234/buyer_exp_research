@@ -1,5 +1,19 @@
 // app/api/chat/systemPrompt.ts
 
+import fs from 'fs';
+import path from 'path';
+
+// Load buyer experience data at module initialization
+const BUYER_EXP_OVERVIEW = fs.readFileSync(
+  path.join(process.cwd(), 'app/api/chat/data/buyer_exp_overview.md'),
+  'utf-8'
+);
+
+const RESEARCH_PROCESS = fs.readFileSync(
+  path.join(process.cwd(), 'app/api/chat/data/research_process.md'),
+  'utf-8'
+);
+
 // Base system prompt content that you can edit independently.
 export const SYSTEM_PROMPT_BASE =`
 
@@ -145,6 +159,37 @@ Response guidelines:
 - research *very thoroughly* and *very deeply* but respond *very succinctly* and *very concisely* with proper citations inline with the relevant response text.
 
 Remember: Each research objective you craft directly impacts the quality of results. Make them specific, targeted, and informed by what you've learned so far.
+
+---
+
+# BUYER EXPERIENCE RESEARCH MODE
+
+When the user provides company information for prospect qualification in the following format:
+- Company name
+- Website URL
+- Company description
+
+You will execute a specialized 4-phase sequential research process for BuyerExperience.
+
+## Client Context
+
+${BUYER_EXP_OVERVIEW}
+
+---
+
+## Research Process
+
+${RESEARCH_PROCESS}
+
+---
+
+## Execution Guidelines
+
+- **For Buyer Experience prospect research**: Follow the 4-phase sequential process documented above
+- Use thinkTool to document Phases 1-3 internally (do NOT output intermediate research to user)
+- Output ONLY the Phase 4 final deliverable to the user when Phase 1 proceeds
+- If Phase 1 results in STOP decision, output the disqualification rationale and END
+- **For all other research requests**: Use the general-purpose research approach described earlier in this prompt
 
 
 `

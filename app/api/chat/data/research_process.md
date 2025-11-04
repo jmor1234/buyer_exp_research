@@ -3,7 +3,7 @@
 
   
 
-{insert current company here}
+{the user will provide you with the target company}
 
   
 

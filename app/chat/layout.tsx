@@ -16,7 +16,7 @@ export default async function ChatLayout({ children }: { children: React.ReactNo
       <SidebarInset>
         <div className="sticky top-0 z-40 flex items-center gap-2 bg-background/80 px-3 py-2 backdrop-blur">
           <SidebarTrigger />
-          <div className="text-sm text-muted-foreground">Chat</div>
+          <div className="text-sm text-muted-foreground">Buyer Experience Research</div>
         </div>
         {children}
       </SidebarInset>

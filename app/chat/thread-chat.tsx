@@ -565,6 +565,7 @@ export function ThreadChat({ threadId, initialMessages }: { threadId: string; in
               <div className="w-full min-h-[60svh] flex flex-col px-3 self-stretch">
                 <div className="pt-4 md:pt-8 text-center">
                   <h1 className="text-2xl md:text-3xl font-medium">What are you working on?</h1>
+                  <p className="text-sm text-muted-foreground mt-2">Buyer Experience Prospect Research</p>
                 </div>
               </div>
             </ConversationEmptyState>
