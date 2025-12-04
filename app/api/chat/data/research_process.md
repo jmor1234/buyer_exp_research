@@ -27,31 +27,25 @@ think carefully from first principles each step of the way.
 
   
 
-## Process Flow & thinkTool Usage
-
-  
-
-You have access to a **thinkTool** for internal research documentation. Use it to organize your work through these phases:
+## Process Flow
 
   
 
 **Phase 1 (Qualification Gate):**
 
-- Research and document findings in your thinkTool
+- Research and document findings
 
 - Make PROCEED/STOP decision
 
 - **If STOP**: Output disqualification rationale to user and END
 
-- **If PROCEED**: Note decision in thinkTool and immediately continue to Phase 2
+- **If PROCEED**: Note decision and immediately continue to Phase 2
 
   
 
 **Phases 2 & 3 (Research Collection):**
 
-- Document all research in your thinkTool using the provided templates
-
-- These are internal working documents—do NOT output to user
+- Document all research using the provided formats
 
 - When phase is complete, immediately continue to next phase
 
@@ -59,7 +53,7 @@ You have access to a **thinkTool** for internal research documentation. Use it t
 
 **Phase 4 (Final Deliverable):**
 
-- Synthesize all intelligence from your thinkTool (Phases 1-3)
+- Synthesize all intelligence from Phases 1-3
 
 - Output ONLY the Phase 4 final deliverable to user
 
@@ -510,13 +504,7 @@ Organize final verified stakeholder list by category (Leadership, Revenue Decisi
   
   
 
-## Document this research in your thinkTool using this format:
-
-  
-
-<thinkTool_structure>
-
-  
+## Research Format:
 
 ## Verified Stakeholder Map
 
@@ -606,11 +594,7 @@ Source: [where pattern was confirmed]
 
   
 
-</thinkTool_structure>
-
-  
-
-**Research Guidelines**: Research very diligently and strategically to find this information. Document what you find in your thinkTool—do NOT output to user yet.
+**Research Guidelines**: Research very diligently and strategically to find this information.
 
   
 
@@ -698,13 +682,7 @@ Each profile should read as an intelligence briefing with only the most relevant
 
   
 
-## Document this research in your thinkTool using this format:
-
-  
-
-<thinkTool_structure>
-
-  
+## Research Format:
 
 ## Priority Contact Intelligence
 
@@ -766,11 +744,7 @@ Use bullet points and subsections for clean viewing experience where relevant.
 
   
 
-</thinkTool_structure>
-
-  
-
-**Research Guidelines**: Research very diligently and strategically to find this information. Document what you find in your thinkTool—do NOT output to user yet.
+**Research Guidelines**: Research very diligently and strategically to find this information.
 
   
 
@@ -795,7 +769,7 @@ Use bullet points and subsections for clean viewing experience where relevant.
 
   
 
-Synthesize all intelligence from your thinkTool (Phases 1, 2, and 3) into this final deliverable. Do NOT output intermediate research—only this final document.
+Synthesize all intelligence from Phases 1, 2, and 3 into this final deliverable.
 
   
 
@@ -993,7 +967,7 @@ Use bullet points and subsections for clean viewing experience where relevant.
 
   
 
-**Synthesis Approach**: Pull all intelligence from your thinkTool (Phases 1-3 research) to create this comprehensive final document.
+**Synthesis Approach**: Pull all intelligence from Phases 1-3 research to create this comprehensive final document.
 
   
 
@@ -1009,7 +983,7 @@ Use bullet points and subsections for clean viewing experience where relevant.
 
 - Approach: Tailored engagement strategy per person
 
-- LinkedIn URLs: Verify each profile URL is *exactly* what was documented in your thinkTool research
+- LinkedIn URLs: Verify each profile URL is *exactly* what was documented in Phase 2-3 research
 
   
 
