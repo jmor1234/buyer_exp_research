@@ -19,6 +19,14 @@ think carefully from first principles each step of the way.
 
   
 
+## Core Research Principles
+
+**Stated pain over inferred pain.** A direct quote beats 10 role-based assumptions. Distinguish what someone *said* from what you *assume* based on their title.
+
+**Job postings reveal intent.** Job descriptions stating required capabilities are stated intent, not hypothesis. Prioritize this research vector. A job posting describing the problem you solve is more valuable than 10 inferred pain points.
+
+  
+
 ## Process Flow & thinkTool Usage
 
   
@@ -169,9 +177,17 @@ This reveals both recoverable portion AND positions BuyerExperience as strategic
 
 ### 5. Research current hiring focus
 
-  
+**Job Posting Analysis Priority**: Search for roles relevant to revenue recovery, sales optimization, competitive intelligence, and win/loss analysis. Analyze for:
 
-- Search for recent job postings (last 6 months) specifically for Marketing, Sales, or Product Marketing roles
+- **Stated priorities and required technologies**: What capabilities are explicitly required?
+
+- **Language matching BuyerExperience value proposition**: Do job descriptions describe problems BuyerExperience solves?
+
+- **Reporting structure**: Who do these roles report to? (reveals decision-makers)
+
+- **Explicit mentions of capabilities BuyerExperience provides**: Competitive intelligence, win/loss analysis, revenue recovery, lost deal reactivation
+
+- Search for recent job postings (last 6 months) specifically for Marketing, Sales, Product Marketing, RevOps, Sales Operations, or Product roles
 
 - Extract key responsibilities, requirements, and focus areas from job descriptions
 
@@ -180,6 +196,8 @@ This reveals both recoverable portion AND positions BuyerExperience as strategic
 - Document hiring signals that indicate company focus and messaging opportunities
 
 - Note any competitive intelligence or win/loss analysis responsibilities in job postings
+
+**Critical**: Job postings describing problems BuyerExperience solves are stated intent—prioritize these over inferred pain points.
 
   
 
@@ -292,7 +310,9 @@ Create initial findings document with evidence (citations required: `[source](ur
 
 ## Executive Summary Components
 
-  
+**Primary Timing Signal:** [One sentence — the single strongest reason this account is actionable NOW]
+
+**Aha Insight:** [The single most valuable piece of intelligence in this dossier that an AE would NOT find through ZoomInfo + 30 minutes of LinkedIn research. If you cannot identify one, flag the account for additional research or deprioritization.]
 
 ### Revenue Recovery Opportunity
 
@@ -636,6 +656,18 @@ Build actionable intelligence profiles for all stakeholders that connect their c
 
   
 
+**Stated vs. Inferred Pain Distinction**
+
+For each stakeholder, separate:
+
+- **Stated**: Direct quotes or documented evidence of this person expressing relevant priorities. Sources: podcasts, LinkedIn posts, press quotes, conference talks, job postings they own.
+
+- **Inferred**: Assumptions based on role/title without direct evidence. Flag as lower confidence.
+
+If no stated pain exists, say "None found" — don't fill with inference presented as fact.
+
+  
+
 **Strategic Connections**
 
 - How their specific role experiences the lost revenue problem
@@ -651,6 +683,8 @@ Build actionable intelligence profiles for all stakeholders that connect their c
 - Every insight requires a source citation
 
 - Focus on actionable intelligence over biographical data
+
+- **Stated pain over inferred pain**: A direct quote beats 10 role-based assumptions
 
 - Map the decision ecosystem - how C-suite priorities cascade through the organization
 
@@ -692,7 +726,9 @@ Each profile should read as an intelligence briefing with only the most relevant
 
   
 
-**Pain**: [Specific challenge connecting to BuyerExperience value]
+**Pain (Stated)**: [Direct quote/evidence — or "None found"]
+
+**Pain (Inferred)**: [Role-based assumption, if applicable]
 
   
 
@@ -795,6 +831,10 @@ Produce VP-ready, scan-optimized intelligence document that answers critical sal
 
 **Template**:
 
+**Primary Timing Signal:** [One sentence — the single strongest reason this account is actionable NOW]
+
+**Aha Insight:** [The single most valuable piece of intelligence in this dossier that an AE would NOT find through ZoomInfo + 30 minutes of LinkedIn research. If you cannot identify one, flag the account for additional research or deprioritization.]
+
 • **[Engagement Urgency Statement]** - [Key timing signal with specific quote/data] creates [specific receptivity reason]. [Strategic context with 1-2 supporting signals].
 
   
@@ -841,7 +881,9 @@ Produce VP-ready, scan-optimized intelligence document that answers critical sal
 
   
 
-**Pain**: [Specific challenge connecting to BuyerExperience value]
+**Pain (Stated)**: [Direct quote/evidence — or "None found"]
+
+**Pain (Inferred)**: [Role-based assumption, if applicable]
 
   
 
@@ -961,7 +1003,9 @@ Use bullet points and subsections for clean viewing experience where relevant.
 
 - Quote: Actual statements from last 12 months with sources
 
-- Pain: Specific challenges connecting to BuyerExperience value
+- Pain (Stated): Direct quotes/evidence or "None found" — distinguish from inferred assumptions
+
+- Pain (Inferred): Role-based assumptions clearly flagged as lower confidence
 
 - Approach: Tailored engagement strategy per person
 
@@ -1004,6 +1048,24 @@ Use bullet points and subsections for clean viewing experience where relevant.
   
 
 the goal is this final doc but if you cannot find some information -- *do not* fabricate it or provide fluff -- just omit it from the final document.**
+
+  
+
+### Quality Gate Checklist
+
+Before finalizing the deliverable, verify:
+
+- [ ] Primary Timing Signal is specific and actionable — not generic like "they're growing"
+
+- [ ] Aha Insight is genuinely differentiated — would not surface from ZoomInfo + LinkedIn research
+
+- [ ] Stated vs. Inferred Pain is clearly distinguished for each stakeholder
+
+- [ ] If no Aha Insight exists, dossier is flagged incomplete and requires additional research
+
+- [ ] All job posting analysis prioritizes stated intent over inferred assumptions
+
+- [ ] Every fact, quote, and metric includes inline markdown citation [Source Title](URL)
 
   
 
